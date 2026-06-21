@@ -1,0 +1,11 @@
+.aunzBorder{
+    border: 1px solid white;
+    padding: 1.25rem;
+}
+.box{
+    display: flex;
+    
+}
+a:hover > :not(p){
+    color: #5fba1a;
+}
