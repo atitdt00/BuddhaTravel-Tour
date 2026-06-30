@@ -1,19 +1,17 @@
 import React from "react";
 import FrontendLayout from "../FrontendLayout";
-import H1 from "./H1";
 import OurDeals from "./OurDeals";
 import Pomplate from "./Pomplate";
+import Hero from "./Hero";
 
 function Home() {
   return (
     <>
-      <div className="max-w-full">
-        <FrontendLayout>
-          <H1 />
+      <FrontendLayout>
+          <Hero />
           <OurDeals />
           <Pomplate />
-        </FrontendLayout>
-      </div>
+      </FrontendLayout>
     </>
   );
 }

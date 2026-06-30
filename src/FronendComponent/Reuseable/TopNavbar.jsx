@@ -12,7 +12,7 @@ import Flag from "react-flagkit";
 import "./TopNavbar.css";
 import { Us, Np, In, Cn, Jp, Ro } from "react-flags-select";
 import FrontendLayout from "../../FrontendLayout";
-import { ShowContext } from "../../createContect";
+import { ShowContext } from "../../createContext";
 import { MdOutlineKeyboardArrowDown } from "react-icons/md";
 
 const languages = [
@@ -46,21 +46,24 @@ function TopNavbar() {
   }, []);
   return (
     <>
-      <div ref={ref} className="bg-blue-500 min-h-10 w-full">
-        <div className="flex  justify-between max-w-[1600px] max-w-full items-center text-[17px] font-bold">
+      <div
+        ref={ref}
+        className="w-full bg-blue-500 "
+      >
+        <div className="flex flex-col md:flex-row max-w-full items-center text-[17px] font-bold">
           <div className="flex flex-wrap text-white items-center flex-1 w-auto">
             <div className="text-lg flex items-center ">
-              <a className="border-r-[0.1pt] p-5">
+              <a className="border-r-[0.1pt] p-2 md:p-5">
                 <FaFacebookF />
               </a>
-              <a className="border-r-[0.1pt] p-5">
+              <a className="border-r-[0.1pt] p-2 md:p-5">
                 <FaSquareWhatsapp />
               </a>
-              <a className="border-r-[0.1pt] p-5">
+              <a className="border-r-[0.1pt] p-2 md:p-5">
                 <FaViber />
               </a>
             </div>
-            <div className="pl-3 flex justify-center items-center gap-3 text-lg md:text-base tracking-widest">
+            <div className="pl-3 flex justify-center items-center gap-3 text-lg md:text-base tracking-normal">
               <a className="flex items-center">
                 <i>
                   <FaPhoneVolume />
@@ -94,7 +97,7 @@ function TopNavbar() {
             <div className="relative min-h-10  min-w-10 ml-1 border-white px-1 py-1 ">
               <button
                 className=" bg-white px-4 md:px-8 py-3 
-                flex justify-around gap-10 items-center
+                flex justify-around gap-2 md:gap-10 items-center
                 transition-all duration-700 ease-in-out
                 "
                 onClick={() => setShow(!show)}
@@ -105,7 +108,7 @@ function TopNavbar() {
                 <span
                   className={`transition-transform ${show ? "rotate-180" : ""} text-black w-5 bg-green-300`}
                 >
-                <MdOutlineKeyboardArrowDown />
+                  <MdOutlineKeyboardArrowDown />
                 </span>
               </button>
               <div
@@ -125,7 +128,7 @@ function TopNavbar() {
               </div>
             </div>
           </div>
-          <div className="bg-[#5fba1a] max-w-50  min-h-15 flex items-center text-base px-4">
+          <div className="bg-[#5fba1a] w-full md:w-auto  min-h-15 flex items-center justify-center text-base px-4">
             <a>Get a free callback</a>
           </div>
         </div>
